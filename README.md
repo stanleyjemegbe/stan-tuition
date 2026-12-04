@@ -1,6 +1,6 @@
 # Stan Tuition website
 
-Static website for Stan Tuition, a small-group Maths and English tuition service for ages 6–16. It's deployed to GitHub Pages with GitHub Actions.
+Static website for Stan Tuition, a Maths and English tuition service for ages 6–16. It's deployed to GitHub Pages with GitHub Actions.
 
 **Live site:** https://stanleyjemegbe.github.io/stan-tuition/
 
@@ -41,4 +41,3 @@ Replace these placeholders:
 - Privacy policy wording
 
 The callback form opens the visitor's email app because GitHub Pages can't process forms. If you want submissions to arrive without the visitor needing an email client, connect a form service such as Formspree.
-# stan-tuition
